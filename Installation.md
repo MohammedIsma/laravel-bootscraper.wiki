@@ -1,5 +1,3 @@
-#Installation
-
 1. Require the package in your project's `composer.json` in one of the following ways
    - Command line: Run `composer require "misma/laravel-bootscraper:dev-master"` 
    OR-
